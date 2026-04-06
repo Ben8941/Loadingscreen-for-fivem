@@ -1,0 +1,93 @@
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url('pics/loading_bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#center-bg {
+    position: absolute;
+    display: flex;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 30%;
+    height: 40%;
+    background-color: rgba(20, 30, 55, 0.521);
+    border-radius: 20px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    border: 3px solid rgba(120, 180, 255, 0.35);
+} 
+
+#server-name {
+    display: flex;
+    position: absolute;
+    font-family: 'Arial', sans-serif;
+    font-size: 45px;
+    font-weight: bold;
+    text-align: center;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    margin: auto;
+    text-transform: uppercase;
+    background: linear-gradient(90deg, #4F8CFF, #22D3EE, #8B5CF6);
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    top: 5% !important;
+    left: 50%;
+    transform: translateX(-50%);
+} 
+
+#connecting {
+    display: flex;
+    position: relative;
+    font-family: 'Arial', sans-serif;
+    font-size: 25px;
+    color: #FFFFFF;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+    top: 40% !important;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#progress-box {
+    position: absolute;
+    width: 80%;
+    height: 25px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    top: 70% !important;
+    left: 50%;
+    transform: translateX(-50%);
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+#progressbar {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #A855F7, #22D3EE);
+}
+
+#hint-text {
+    display: flex;
+    position: absolute;
+    font-family: 'Arial', sans-serif;
+    font-size: 18px;
+    color: #555555;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+    top: 85% !important;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+}
+
